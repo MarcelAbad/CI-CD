@@ -4,7 +4,7 @@ COPY package*.json ./
 RUN npm ci --omit=dev
 COPY src ./src
 COPY openapi.yaml ./openapi.yaml
-ARG GIT_SHA=local
+ARG GIT_SHA
 ENV GIT_SHA=$GIT_SHA
 ENV NODE_ENV=production
 ENV PORT=3000
